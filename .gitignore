@@ -1,0 +1,9 @@
+# GCP Service Account Key (Private)
+assignment-2-cpc357-484605-effbd977ba42.json
+
+# Python temporary files
+__pycache__/
+*.pyc
+
+# OS generated files
+.DS_Store
